@@ -24,34 +24,34 @@ window.WEBSALES = {
   plans: [
     {
       name: "Básico",
-      price: 550,
+      price: 750,
       tagline: "Para quem está a começar",
-      features: ["1 utilizador", "1 empresa", "Vendas e facturação", "Stock básico", "Exportação Excel e PDF"]
+      features: ["1 utilizador", "1 empresa e 1 loja", "Facturação e POS", "Stock", "20 SMS por mês", "Exportação Excel e PDF"]
     },
     {
       name: "Essencial",
-      price: 1500,
+      price: 1950,
       tagline: "Pequenas lojas e serviços",
-      features: ["Até 3 utilizadores", "1 empresa", "Vendas, facturação e stock", "App offline (1 dispositivo)", "Suporte por ticket (48h)"]
+      features: ["Até 3 utilizadores", "1 empresa, até 2 lojas", "Tudo do Básico", "Tesouraria, caixa e despesas", "50 SMS por mês", "Suporte por ticket (48h)"]
     },
     {
       name: "Profissional",
-      price: 4500,
+      price: 4950,
       tagline: "Empresas em crescimento",
       highlight: true,
-      features: ["Até 10 utilizadores", "Até 3 empresas", "Contabilidade", "Portal do cliente", "Ligação ao Power BI", "Suporte em 24h"]
+      features: ["Até 10 utilizadores", "Até 3 empresas", "Tudo do Essencial", "Contabilidade e RH", "1 módulo de sector", "Portal do cliente", "130 SMS por mês", "Suporte em 24h"]
     },
     {
       name: "Empresarial",
-      price: 12000,
+      price: 12500,
       tagline: "Várias filiais e armazéns",
-      features: ["Até 30 utilizadores", "Até 10 empresas", "Tudo do Profissional", "App offline ilimitada", "Suporte em 8h"]
+      features: ["Até 30 utilizadores", "Até 10 empresas", "Tudo do Profissional", "Todos os módulos de sector", "Ligação ao Power BI", "340 SMS por mês", "Suporte em 8h"]
     },
     {
       name: "Corporativo",
       price: 25000,
       tagline: "Grupos e grandes operações",
-      features: ["Utilizadores ilimitados", "Empresas ilimitadas", "Tudo do Empresarial", "Gestor de conta dedicado", "Suporte em 2h"]
+      features: ["Utilizadores ilimitados", "Empresas ilimitadas", "Tudo do Empresarial", "Gestor de conta dedicado", "680 SMS por mês", "Suporte em 2h"]
     }
   ]
 };
